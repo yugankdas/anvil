@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #0E1116;
+    --bg-secondary: #171C23;
+    --border: #2B3440;
+    
+    --accent-cyan: #5DD6F2;
+    --accent-amber: #F4B740;
+    --accent-red: #E05A5A;
+    --accent-green: #4FAE6A;
+    --accent-purple: #9A7CFF;
+    
+    --text-primary: #FFFFFF;
+    --text-secondary: #9CA3AF;
+  }
+  
+  body {
+    @apply bg-[#0E1116] text-[#FFFFFF] antialiased overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .neo-border {
+    @apply border border-[#2B3440];
+  }
+  .neo-card {
+    @apply bg-[#171C23] neo-border;
+  }
+}
+
+/* React Flow custom styles to match institutional theme */
+.react-flow__node {
+  border-radius: 0 !important;
+}
+.react-flow__handle {
+  border-radius: 0 !important;
+  width: 8px !important;
+  height: 8px !important;
+  border: 1px solid var(--border) !important;
+}
+.react-flow__edge-path {
+  stroke-width: 2 !important;
+}
