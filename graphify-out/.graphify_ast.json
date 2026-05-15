@@ -1,0 +1,3593 @@
+{
+  "nodes": [
+    {
+      "id": "backend_agents_base_py",
+      "label": "base.py",
+      "file_type": "code",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_base_baseagent",
+      "label": "BaseAgent",
+      "file_type": "code",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "agents_base_baseagent_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L5"
+    },
+    {
+      "id": "agents_base_name",
+      "label": "name()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "agents_base_process",
+      "label": "process()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L14"
+    },
+    {
+      "id": "agents_base_rationale_15",
+      "label": "Process the incident and return a structured output.         Returns dict with:",
+      "file_type": "rationale",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L15"
+    },
+    {
+      "id": "backend_agents_executor_py",
+      "label": "executor.py",
+      "file_type": "code",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_executor_executoragent",
+      "label": "ExecutorAgent",
+      "file_type": "code",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "baseagent",
+      "label": "BaseAgent",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "agents_executor_name",
+      "label": "name()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "agents_executor_executoragent_process",
+      "label": ".process()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "backend_agents_governance_py",
+      "label": "governance.py",
+      "file_type": "code",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_governance_governanceagent",
+      "label": "GovernanceAgent",
+      "file_type": "code",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "baseagent",
+      "label": "BaseAgent",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "agents_governance_name",
+      "label": "name()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "agents_governance_governanceagent_process",
+      "label": ".process()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "backend_agents_planner_py",
+      "label": "planner.py",
+      "file_type": "code",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_planner_planneragent",
+      "label": "PlannerAgent",
+      "file_type": "code",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "baseagent",
+      "label": "BaseAgent",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "agents_planner_name",
+      "label": "name()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "agents_planner_planneragent_process",
+      "label": ".process()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "backend_agents_reliability_py",
+      "label": "reliability.py",
+      "file_type": "code",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_reliability_reliabilityagent",
+      "label": "ReliabilityAgent",
+      "file_type": "code",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "baseagent",
+      "label": "BaseAgent",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "agents_reliability_name",
+      "label": "name()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "agents_reliability_reliabilityagent_process",
+      "label": ".process()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "backend_agents_risk_py",
+      "label": "risk.py",
+      "file_type": "code",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_risk_riskagent",
+      "label": "RiskAgent",
+      "file_type": "code",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "baseagent",
+      "label": "BaseAgent",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "agents_risk_name",
+      "label": "name()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "agents_risk_riskagent_process",
+      "label": ".process()",
+      "file_type": "code",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "backend_agents_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\agents\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_app_main_py",
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_main_websocket_endpoint",
+      "label": "websocket_endpoint()",
+      "file_type": "code",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L25"
+    },
+    {
+      "id": "backend_app_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_database_engine_py",
+      "label": "engine.py",
+      "file_type": "code",
+      "source_file": "backend\\database\\engine.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "database_engine_get_db",
+      "label": "get_db()",
+      "file_type": "code",
+      "source_file": "backend\\database\\engine.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "backend_database_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\database\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_models_agent_output_py",
+      "label": "agent_output.py",
+      "file_type": "code",
+      "source_file": "backend\\models\\agent_output.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_agent_output_agentoutput",
+      "label": "AgentOutput",
+      "file_type": "code",
+      "source_file": "backend\\models\\agent_output.py",
+      "source_location": "L5"
+    },
+    {
+      "id": "base",
+      "label": "Base",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "backend_models_incident_py",
+      "label": "incident.py",
+      "file_type": "code",
+      "source_file": "backend\\models\\incident.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_incident_incident",
+      "label": "Incident",
+      "file_type": "code",
+      "source_file": "backend\\models\\incident.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "base",
+      "label": "Base",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "backend_models_trace_event_py",
+      "label": "trace_event.py",
+      "file_type": "code",
+      "source_file": "backend\\models\\trace_event.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_trace_event_traceevent",
+      "label": "TraceEvent",
+      "file_type": "code",
+      "source_file": "backend\\models\\trace_event.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "base",
+      "label": "Base",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "backend_models_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\models\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_orchestrator_runtime_py",
+      "label": "runtime.py",
+      "file_type": "code",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "orchestrator_runtime_process_incident",
+      "label": "process_incident()",
+      "file_type": "code",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L23"
+    },
+    {
+      "id": "backend_orchestrator_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\orchestrator\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_routes_agents_py",
+      "label": "agents.py",
+      "file_type": "code",
+      "source_file": "backend\\routes\\agents.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "routes_agents_agentstate",
+      "label": "AgentState",
+      "file_type": "code",
+      "source_file": "backend\\routes\\agents.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "basemodel",
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "routes_agents_get_agents_state",
+      "label": "get_agents_state()",
+      "file_type": "code",
+      "source_file": "backend\\routes\\agents.py",
+      "source_location": "L15"
+    },
+    {
+      "id": "backend_routes_incidents_py",
+      "label": "incidents.py",
+      "file_type": "code",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "routes_incidents_list_incidents",
+      "label": "list_incidents()",
+      "file_type": "code",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L11"
+    },
+    {
+      "id": "routes_incidents_get_incident",
+      "label": "get_incident()",
+      "file_type": "code",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "backend_routes_webhook_py",
+      "label": "webhook.py",
+      "file_type": "code",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "routes_webhook_incidentpayload",
+      "label": "IncidentPayload",
+      "file_type": "code",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "basemodel",
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "routes_webhook_receive_incident",
+      "label": "receive_incident()",
+      "file_type": "code",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L18"
+    },
+    {
+      "id": "backend_routes_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\routes\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_services_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\services\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_websocket_manager_py",
+      "label": "manager.py",
+      "file_type": "code",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "websocket_manager_connectionmanager",
+      "label": "ConnectionManager",
+      "file_type": "code",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L5"
+    },
+    {
+      "id": "websocket_manager_connectionmanager_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "websocket_manager_connectionmanager_connect",
+      "label": ".connect()",
+      "file_type": "code",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "websocket_manager_connectionmanager_disconnect",
+      "label": ".disconnect()",
+      "file_type": "code",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "websocket_manager_connectionmanager_broadcast",
+      "label": ".broadcast()",
+      "file_type": "code",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "backend_websocket_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\websocket\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_next_env_d_ts",
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "frontend\\next-env.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_next_config_mjs",
+      "label": "next.config.mjs",
+      "file_type": "code",
+      "source_file": "frontend\\next.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_next_config_nextconfig",
+      "label": "nextConfig",
+      "file_type": "code",
+      "source_file": "frontend\\next.config.mjs",
+      "source_location": "L2"
+    },
+    {
+      "id": "frontend_postcss_config_mjs",
+      "label": "postcss.config.mjs",
+      "file_type": "code",
+      "source_file": "frontend\\postcss.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_postcss_config_config",
+      "label": "config",
+      "file_type": "code",
+      "source_file": "frontend\\postcss.config.mjs",
+      "source_location": "L2"
+    },
+    {
+      "id": "frontend_tailwind_config_ts",
+      "label": "tailwind.config.ts",
+      "file_type": "code",
+      "source_file": "frontend\\tailwind.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_src_app_layout_tsx",
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_layout_metadata",
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "frontend_src_app_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_page_connected_realtimeoutputs_realtimeevents_activeagents_incidentstatus",
+      "label": "{ connected, realtimeOutputs, realtimeEvents, activeAgents, incidentStatus }",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L17"
+    },
+    {
+      "id": "app_page_agents_setagents",
+      "label": "[agents, setAgents]",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L18"
+    },
+    {
+      "id": "app_page_displayagents",
+      "label": "displayAgents",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "frontend_src_components_agents_agentcard_tsx",
+      "label": "AgentCard.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_agentcard_agentcardprops",
+      "label": "AgentCardProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "agents_agentcard_agentcard",
+      "label": "AgentCard()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "frontend_src_components_governance_decisionblock_tsx",
+      "label": "DecisionBlock.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "governance_decisionblock_decisionblockprops",
+      "label": "DecisionBlockProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "governance_decisionblock_decisionblock",
+      "label": "DecisionBlock()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "frontend_src_components_governance_governancegraph_tsx",
+      "label": "GovernanceGraph.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "governance_governancegraph_initialnodes",
+      "label": "initialNodes",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L16"
+    },
+    {
+      "id": "governance_governancegraph_initialedges",
+      "label": "initialEdges",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L25"
+    },
+    {
+      "id": "governance_governancegraph_governancegraphprops",
+      "label": "GovernanceGraphProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L33"
+    },
+    {
+      "id": "governance_governancegraph_nodes_setnodes_onnodeschange",
+      "label": "[nodes, setNodes, onNodesChange]",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L38"
+    },
+    {
+      "id": "governance_governancegraph_edges_setedges_onedgeschange",
+      "label": "[edges, setEdges, onEdgesChange]",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L39"
+    },
+    {
+      "id": "governance_governancegraph_agentname",
+      "label": "agentName",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L44"
+    },
+    {
+      "id": "governance_governancegraph_key",
+      "label": "key",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L46"
+    },
+    {
+      "id": "governance_governancegraph_onconnect",
+      "label": "onConnect",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L69"
+    },
+    {
+      "id": "frontend_src_components_governance_governancepanel_tsx",
+      "label": "GovernancePanel.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "governance_governancepanel_governancepanelprops",
+      "label": "GovernancePanelProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "governance_governancepanel_governancepanel",
+      "label": "GovernancePanel()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "frontend_src_components_incidents_incidentsubmit_tsx",
+      "label": "IncidentSubmit.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\incidents\\IncidentSubmit.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "incidents_incidentsubmit_incidentsubmit",
+      "label": "IncidentSubmit()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\incidents\\IncidentSubmit.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "frontend_src_components_layout_mainlayout_tsx",
+      "label": "MainLayout.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "layout_mainlayout_mainlayoutprops",
+      "label": "MainLayoutProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "layout_mainlayout_mainlayout",
+      "label": "MainLayout()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "frontend_src_components_layout_topbar_tsx",
+      "label": "TopBar.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\layout\\TopBar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "layout_topbar_topbar",
+      "label": "TopBar()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\layout\\TopBar.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "frontend_src_components_timeline_timelinepanel_tsx",
+      "label": "TimelinePanel.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "timeline_timelinepanel_timelinepanelprops",
+      "label": "TimelinePanelProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "timeline_timelinepanel_keyevents",
+      "label": "keyEvents",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L13"
+    },
+    {
+      "id": "frontend_src_components_trace_tracepanel_tsx",
+      "label": "TracePanel.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "trace_tracepanel_tracepanelprops",
+      "label": "TracePanelProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "trace_tracepanel_tracepanel",
+      "label": "TracePanel()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L12"
+    },
+    {
+      "id": "frontend_src_components_ui_badge_tsx",
+      "label": "badge.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ui_badge_badgevariants",
+      "label": "badgeVariants",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "ui_badge_badgeprops",
+      "label": "BadgeProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "ui_badge_badge",
+      "label": "Badge()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L30"
+    },
+    {
+      "id": "frontend_src_components_ui_button_tsx",
+      "label": "button.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ui_button_buttonvariants",
+      "label": "buttonVariants",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "ui_button_buttonprops",
+      "label": "ButtonProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L36"
+    },
+    {
+      "id": "ui_button_button",
+      "label": "Button",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L42"
+    },
+    {
+      "id": "frontend_src_components_ui_card_tsx",
+      "label": "card.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ui_card_card",
+      "label": "Card",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "ui_card_cardheader",
+      "label": "CardHeader",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L20"
+    },
+    {
+      "id": "ui_card_cardtitle",
+      "label": "CardTitle",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "ui_card_carddescription",
+      "label": "CardDescription",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L47"
+    },
+    {
+      "id": "ui_card_cardcontent",
+      "label": "CardContent",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L59"
+    },
+    {
+      "id": "ui_card_cardfooter",
+      "label": "CardFooter",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L67"
+    },
+    {
+      "id": "frontend_src_components_ui_resizable_tsx",
+      "label": "resizable.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\resizable.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_src_components_ui_statusbadge_tsx",
+      "label": "StatusBadge.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\StatusBadge.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ui_statusbadge_statusbadgeprops",
+      "label": "StatusBadgeProps",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\StatusBadge.tsx",
+      "source_location": "L3"
+    },
+    {
+      "id": "ui_statusbadge_statusbadge",
+      "label": "StatusBadge()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\ui\\StatusBadge.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "frontend_src_hooks_usewebsocket_ts",
+      "label": "useWebSocket.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\hooks\\useWebSocket.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "hooks_usewebsocket_usewebsocket",
+      "label": "useWebSocket()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\hooks\\useWebSocket.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "frontend_src_lib_api_ts",
+      "label": "api.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_api_submitincident",
+      "label": "submitIncident()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "lib_api_getincidents",
+      "label": "getIncidents()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "lib_api_getincidentdetails",
+      "label": "getIncidentDetails()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "lib_api_getagentsstate",
+      "label": "getAgentsState()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "frontend_src_lib_utils_ts",
+      "label": "utils.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_utils_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "frontend_src_styles_fonts_ts",
+      "label": "fonts.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\styles\\fonts.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "styles_fonts_spacegrotesk",
+      "label": "spaceGrotesk",
+      "file_type": "code",
+      "source_file": "frontend\\src\\styles\\fonts.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "styles_fonts_jetbrainsmono",
+      "label": "jetBrainsMono",
+      "file_type": "code",
+      "source_file": "frontend\\src\\styles\\fonts.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "frontend_src_types_index_ts",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "types_index_incidentstatus",
+      "label": "IncidentStatus",
+      "file_type": "code",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "types_index_agentstatus",
+      "label": "AgentStatus",
+      "file_type": "code",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L2"
+    },
+    {
+      "id": "types_index_incident",
+      "label": "Incident",
+      "file_type": "code",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "types_index_agentoutput",
+      "label": "AgentOutput",
+      "file_type": "code",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "types_index_traceevent",
+      "label": "TraceEvent",
+      "file_type": "code",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "types_index_agentstate",
+      "label": "AgentState",
+      "file_type": "code",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L35"
+    }
+  ],
+  "edges": [
+    {
+      "source": "backend_agents_base_py",
+      "target": "abc",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_base_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_base_py",
+      "target": "agents_base_baseagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_base_baseagent",
+      "target": "agents_base_baseagent_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_base_py",
+      "target": "agents_base_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_base_py",
+      "target": "agents_base_process",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_base_rationale_15",
+      "target": "agents_base_baseagent_process",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\base.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_executor_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_executor_py",
+      "target": "agents_base",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_executor_py",
+      "target": "agents_executor_executoragent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_executor_executoragent",
+      "target": "baseagent",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_executor_py",
+      "target": "agents_executor_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_executor_executoragent",
+      "target": "agents_executor_executoragent_process",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_governance_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_governance_py",
+      "target": "agents_base",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_governance_py",
+      "target": "agents_governance_governanceagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_governance_governanceagent",
+      "target": "baseagent",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_governance_py",
+      "target": "agents_governance_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_governance_governanceagent",
+      "target": "agents_governance_governanceagent_process",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_planner_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_planner_py",
+      "target": "agents_base",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_planner_py",
+      "target": "agents_planner_planneragent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_planner_planneragent",
+      "target": "baseagent",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_planner_py",
+      "target": "agents_planner_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_planner_planneragent",
+      "target": "agents_planner_planneragent_process",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_reliability_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_reliability_py",
+      "target": "agents_base",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_reliability_py",
+      "target": "agents_reliability_reliabilityagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_reliability_reliabilityagent",
+      "target": "baseagent",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_reliability_py",
+      "target": "agents_reliability_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_reliability_reliabilityagent",
+      "target": "agents_reliability_reliabilityagent_process",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_risk_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_risk_py",
+      "target": "agents_base",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_risk_py",
+      "target": "agents_risk_riskagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_risk_riskagent",
+      "target": "baseagent",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_agents_risk_py",
+      "target": "agents_risk_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_risk_riskagent",
+      "target": "agents_risk_riskagent_process",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "fastapi_middleware_cors",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "database_engine",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "routes",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "websocket_manager",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "app_main_websocket_endpoint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "uvicorn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_database_engine_py",
+      "target": "sqlalchemy",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\database\\engine.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_database_engine_py",
+      "target": "sqlalchemy_orm",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\database\\engine.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_database_engine_py",
+      "target": "database_engine_get_db",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\database\\engine.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_agent_output_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\agent_output.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_agent_output_py",
+      "target": "sqlalchemy",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\agent_output.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_agent_output_py",
+      "target": "database_engine",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\agent_output.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_agent_output_py",
+      "target": "models_agent_output_agentoutput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\agent_output.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "models_agent_output_agentoutput",
+      "target": "base",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\agent_output.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_incident_py",
+      "target": "uuid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\incident.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_incident_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\incident.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_incident_py",
+      "target": "sqlalchemy",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\incident.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_incident_py",
+      "target": "database_engine",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\incident.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_incident_py",
+      "target": "models_incident_incident",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\incident.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "models_incident_incident",
+      "target": "base",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\incident.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_trace_event_py",
+      "target": "uuid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\trace_event.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_trace_event_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\trace_event.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_trace_event_py",
+      "target": "sqlalchemy",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\trace_event.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_trace_event_py",
+      "target": "database_engine",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\trace_event.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_models_trace_event_py",
+      "target": "models_trace_event_traceevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\trace_event.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "models_trace_event_traceevent",
+      "target": "base",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\models\\trace_event.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "sqlalchemy_orm",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "database_engine",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "models_incident",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "models_agent_output",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "models_trace_event",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "websocket_manager",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "agents_planner",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "agents_risk",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "agents_reliability",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "agents_governance",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "agents_executor",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_orchestrator_runtime_py",
+      "target": "orchestrator_runtime_process_incident",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\orchestrator\\runtime.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_agents_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\agents.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_agents_py",
+      "target": "pydantic",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\agents.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_agents_py",
+      "target": "routes_agents_agentstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\agents.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "routes_agents_agentstate",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\agents.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_agents_py",
+      "target": "routes_agents_get_agents_state",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\agents.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_incidents_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_incidents_py",
+      "target": "sqlalchemy_orm",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_incidents_py",
+      "target": "database_engine",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_incidents_py",
+      "target": "models_incident",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_incidents_py",
+      "target": "models_agent_output",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_incidents_py",
+      "target": "models_trace_event",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_incidents_py",
+      "target": "routes_incidents_list_incidents",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_incidents_py",
+      "target": "routes_incidents_get_incident",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\incidents.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_webhook_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_webhook_py",
+      "target": "pydantic",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_webhook_py",
+      "target": "sqlalchemy_orm",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_webhook_py",
+      "target": "database_engine",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_webhook_py",
+      "target": "models_incident",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_webhook_py",
+      "target": "orchestrator_runtime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_webhook_py",
+      "target": "routes_webhook_incidentpayload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "routes_webhook_incidentpayload",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_routes_webhook_py",
+      "target": "routes_webhook_receive_incident",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_websocket_manager_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_websocket_manager_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_websocket_manager_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_websocket_manager_py",
+      "target": "websocket_manager_connectionmanager",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "websocket_manager_connectionmanager",
+      "target": "websocket_manager_connectionmanager_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "websocket_manager_connectionmanager",
+      "target": "websocket_manager_connectionmanager_connect",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "websocket_manager_connectionmanager",
+      "target": "websocket_manager_connectionmanager_disconnect",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "websocket_manager_connectionmanager",
+      "target": "websocket_manager_connectionmanager_broadcast",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "websocket_manager_connectionmanager_broadcast",
+      "target": "websocket_manager_connectionmanager_disconnect",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\websocket\\manager.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_next_config_mjs",
+      "target": "frontend_next_config_nextconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\next.config.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_postcss_config_mjs",
+      "target": "frontend_postcss_config_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\postcss.config.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tailwind_config_ts",
+      "target": "tailwindcss",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tailwind.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "next",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "frontend_src_styles_fonts_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "styles_fonts_spacegrotesk",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "styles_fonts_jetbrainsmono",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "c_users_yugan_desktop_anvil_frontend_src_app_globals_css",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "app_layout_metadata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_components_layout_mainlayout_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "layout_mainlayout_mainlayout",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_components_agents_agentcard_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "agents_agentcard_agentcard",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_components_governance_governancepanel_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "governance_governancepanel_governancepanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_components_trace_tracepanel_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "trace_tracepanel_tracepanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_components_timeline_timelinepanel_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "timeline_timelinepanel_timelinepanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_components_incidents_incidentsubmit_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "incidents_incidentsubmit_incidentsubmit",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_lib_api_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "lib_api_getagentsstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_hooks_usewebsocket_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "hooks_usewebsocket_usewebsocket",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_types_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "types_index_agentstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "frontend_src_components_governance_governancegraph_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "governance_governancegraph_governancegraph",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "app_page_connected_realtimeoutputs_realtimeevents_activeagents_incidentstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "app_page_agents_setagents",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "app_page_displayagents",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_agents_agentcard_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_agents_agentcard_tsx",
+      "target": "frontend_src_components_ui_statusbadge_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_agents_agentcard_tsx",
+      "target": "ui_statusbadge_statusbadge",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_agents_agentcard_tsx",
+      "target": "frontend_src_types_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_agents_agentcard_tsx",
+      "target": "types_index_agentstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_agents_agentcard_tsx",
+      "target": "agents_agentcard_agentcardprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_agents_agentcard_tsx",
+      "target": "agents_agentcard_agentcard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\agents\\AgentCard.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_decisionblock_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_decisionblock_tsx",
+      "target": "frontend_src_types_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_decisionblock_tsx",
+      "target": "types_index_agentoutput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_decisionblock_tsx",
+      "target": "frontend_src_lib_utils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_decisionblock_tsx",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_decisionblock_tsx",
+      "target": "governance_decisionblock_decisionblockprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_decisionblock_tsx",
+      "target": "governance_decisionblock_decisionblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\DecisionBlock.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "style_css",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "governance_governancegraph_initialnodes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "governance_governancegraph_initialedges",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "governance_governancegraph_governancegraphprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "governance_governancegraph_nodes_setnodes_onnodeschange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "governance_governancegraph_edges_setedges_onedgeschange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "governance_governancegraph_agentname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "governance_governancegraph_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancegraph_tsx",
+      "target": "governance_governancegraph_onconnect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernanceGraph.tsx",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancepanel_tsx",
+      "target": "frontend_src_types_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancepanel_tsx",
+      "target": "types_index_agentoutput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancepanel_tsx",
+      "target": "frontend_src_components_governance_decisionblock_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancepanel_tsx",
+      "target": "governance_decisionblock_decisionblock",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancepanel_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancepanel_tsx",
+      "target": "governance_governancepanel_governancepanelprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_governance_governancepanel_tsx",
+      "target": "governance_governancepanel_governancepanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\governance\\GovernancePanel.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_incidents_incidentsubmit_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\incidents\\IncidentSubmit.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_incidents_incidentsubmit_tsx",
+      "target": "frontend_src_lib_api_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\incidents\\IncidentSubmit.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_incidents_incidentsubmit_tsx",
+      "target": "lib_api_submitincident",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\incidents\\IncidentSubmit.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_incidents_incidentsubmit_tsx",
+      "target": "incidents_incidentsubmit_incidentsubmit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\incidents\\IncidentSubmit.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_mainlayout_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_mainlayout_tsx",
+      "target": "frontend_src_components_layout_topbar_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_mainlayout_tsx",
+      "target": "layout_topbar_topbar",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_mainlayout_tsx",
+      "target": "frontend_src_components_timeline_timelinepanel_tsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_mainlayout_tsx",
+      "target": "timeline_timelinepanel_timelinepanel",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_mainlayout_tsx",
+      "target": "layout_mainlayout_mainlayoutprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_mainlayout_tsx",
+      "target": "layout_mainlayout_mainlayout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\MainLayout.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_topbar_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\TopBar.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_topbar_tsx",
+      "target": "date_fns",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\TopBar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_topbar_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\TopBar.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_layout_topbar_tsx",
+      "target": "layout_topbar_topbar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\layout\\TopBar.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_timeline_timelinepanel_tsx",
+      "target": "frontend_src_types_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_timeline_timelinepanel_tsx",
+      "target": "types_index_traceevent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_timeline_timelinepanel_tsx",
+      "target": "date_fns",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_timeline_timelinepanel_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_timeline_timelinepanel_tsx",
+      "target": "timeline_timelinepanel_timelinepanelprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_timeline_timelinepanel_tsx",
+      "target": "timeline_timelinepanel_keyevents",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\timeline\\TimelinePanel.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_trace_tracepanel_tsx",
+      "target": "frontend_src_types_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_trace_tracepanel_tsx",
+      "target": "types_index_traceevent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_trace_tracepanel_tsx",
+      "target": "date_fns",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_trace_tracepanel_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_trace_tracepanel_tsx",
+      "target": "frontend_src_lib_utils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_trace_tracepanel_tsx",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_trace_tracepanel_tsx",
+      "target": "trace_tracepanel_tracepanelprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_trace_tracepanel_tsx",
+      "target": "trace_tracepanel_tracepanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\trace\\TracePanel.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "class_variance_authority",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "frontend_src_lib_utils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "ui_badge_badgevariants",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "ui_badge_badgeprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "ui_badge_badge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_badge_badge",
+      "target": "ui_badge_badgevariants",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\badge.tsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "react_slot",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "class_variance_authority",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "frontend_src_lib_utils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "ui_button_buttonvariants",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "ui_button_buttonprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "ui_button_button",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\button.tsx",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "frontend_src_lib_utils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "ui_card_card",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "ui_card_cardheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "ui_card_cardtitle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "ui_card_carddescription",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "ui_card_cardcontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "ui_card_cardfooter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\card.tsx",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_resizable_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\resizable.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_resizable_tsx",
+      "target": "react_resizable_panels",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\resizable.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_resizable_tsx",
+      "target": "frontend_src_lib_utils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\resizable.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_resizable_tsx",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\resizable.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_statusbadge_tsx",
+      "target": "frontend_src_lib_utils_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\StatusBadge.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_statusbadge_tsx",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\StatusBadge.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_statusbadge_tsx",
+      "target": "ui_statusbadge_statusbadgeprops",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\StatusBadge.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_statusbadge_tsx",
+      "target": "ui_statusbadge_statusbadge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\components\\ui\\StatusBadge.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_hooks_usewebsocket_ts",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\hooks\\useWebSocket.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_hooks_usewebsocket_ts",
+      "target": "frontend_src_types_index_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\hooks\\useWebSocket.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_hooks_usewebsocket_ts",
+      "target": "types_index_agentstate",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\hooks\\useWebSocket.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_hooks_usewebsocket_ts",
+      "target": "types_index_agentoutput",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\hooks\\useWebSocket.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_hooks_usewebsocket_ts",
+      "target": "types_index_traceevent",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\hooks\\useWebSocket.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_hooks_usewebsocket_ts",
+      "target": "hooks_usewebsocket_usewebsocket",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\hooks\\useWebSocket.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_api_ts",
+      "target": "lib_api_submitincident",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_api_ts",
+      "target": "lib_api_getincidents",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_api_ts",
+      "target": "lib_api_getincidentdetails",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_api_ts",
+      "target": "lib_api_getagentsstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\api.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "clsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "tailwind_merge",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "lib_utils_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_styles_fonts_ts",
+      "target": "google",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\styles\\fonts.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_styles_fonts_ts",
+      "target": "styles_fonts_spacegrotesk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\styles\\fonts.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_styles_fonts_ts",
+      "target": "styles_fonts_jetbrainsmono",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\styles\\fonts.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_types_index_ts",
+      "target": "types_index_incidentstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_types_index_ts",
+      "target": "types_index_agentstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_types_index_ts",
+      "target": "types_index_incident",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_types_index_ts",
+      "target": "types_index_agentoutput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_types_index_ts",
+      "target": "types_index_traceevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_types_index_ts",
+      "target": "types_index_agentstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\types\\index.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_executor_executoragent",
+      "target": "agents_base_baseagent",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\agents\\executor.py",
+      "source_location": "L2",
+      "weight": 0.8
+    },
+    {
+      "source": "agents_governance_governanceagent",
+      "target": "agents_base_baseagent",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\agents\\governance.py",
+      "source_location": "L2",
+      "weight": 0.8
+    },
+    {
+      "source": "agents_planner_planneragent",
+      "target": "agents_base_baseagent",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\agents\\planner.py",
+      "source_location": "L2",
+      "weight": 0.8
+    },
+    {
+      "source": "agents_reliability_reliabilityagent",
+      "target": "agents_base_baseagent",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\agents\\reliability.py",
+      "source_location": "L2",
+      "weight": 0.8
+    },
+    {
+      "source": "agents_risk_riskagent",
+      "target": "agents_base_baseagent",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\agents\\risk.py",
+      "source_location": "L2",
+      "weight": 0.8
+    },
+    {
+      "source": "routes_webhook_incidentpayload",
+      "target": "models_incident_incident",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\routes\\webhook.py",
+      "source_location": "L5",
+      "weight": 0.8
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
